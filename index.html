@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estação Verde 3.0</title>
+<link rel="stylesheet" href="estilo.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="logo">
+    <img src="logo.png" class="logo-img">
+</div>
+
+<!-- LOGIN -->
+<div id="loginBox" class="box">
+<h3>Login</h3>
+<input id="loginInput" placeholder="Login">
+<input id="senhaInput" type="password" placeholder="Senha">
+<button onclick="login()">Entrar</button>
+<p id="loginMsg"></p>
+</div>
+
+<!-- SISTEMA -->
+<div id="sistema" class="hidden">
+
+<header>
+<button onclick="abrir('produtos')">Produtos</button>
+<button onclick="abrir('venda')">Venda</button>
+<button onclick="abrir('historico')">Histórico</button>
+<button onclick="abrir('caixa')">Caixa</button>
+<button onclick="sair()">Sair</button>
+</header>
+
+<div class="container">
+
+<!-- PRODUTOS -->
+<div id="produtos" class="box hidden">
+<h3>Produtos</h3>
+
+<input id="nomeProduto" placeholder="Nome do Produto">
+<input id="estoqueProduto" type="number" placeholder="Estoque">
+<input id="precoProduto" type="number" placeholder="Preço">
+<button onclick="adicionarProduto()">Salvar</button>
+
+<hr>
+<ul id="listaProdutos"></ul>
+</div>
+
+<!-- VENDA -->
+<div id="venda" class="box hidden">
+<h3>Nova Venda</h3>
+
+<select id="produtoVenda"></select>
+<input id="quantidadeVenda" type="number" placeholder="Quantidade">
+<button onclick="adicionarCarrinho()">Adicionar</button>
+
+<hr>
+<ul id="listaCarrinho"></ul>
+<p class="total">Total: R$ <span id="totalVenda">0.00</span></p>
+<button onclick="finalizarVenda()">Finalizar Venda</button>
+</div>
+
+<!-- HISTÓRICO -->
+<div id="historico" class="box hidden">
+<h3>Histórico</h3>
+<ul id="listaHistorico"></ul>
+</div>
+
+<!-- CAIXA -->
+<div id="caixa" class="box hidden">
+<h3>Caixa</h3>
+<input id="valorInicial" type="number" placeholder="Valor inicial">
+<button onclick="abrirCaixa()">Abrir</button>
+<button onclick="fecharCaixa()">Fechar</button>
+<p id="infoCaixa"></p>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>

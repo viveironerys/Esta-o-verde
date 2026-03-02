@@ -1,0 +1,67 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(135deg,#0f3d1f,#1b5e20);
+    color:white;
+}
+
+.logo{text-align:center;padding:20px;}
+.logo-img{width:250px;}
+
+header{
+    background:#145a1a;
+    padding:10px;
+    text-align:center;
+}
+
+button{
+    padding:6px 10px;
+    border:none;
+    border-radius:6px;
+    background:#2e7d32;
+    color:white;
+    cursor:pointer;
+    margin:3px;
+}
+
+button:hover{background:#43a047;}
+
+.container{padding:20px;max-width:900px;margin:auto;}
+.box{
+    background:rgba(255,255,255,0.1);
+    padding:20px;
+    border-radius:12px;
+    margin-top:20px;
+}
+
+.hidden{display:none;}
+
+input, select{
+    padding:8px;
+    margin:6px 0;
+    border-radius:6px;
+    border:none;
+    width:100%;
+}
+
+ul{list-style:none;padding:0;}
+
+.produto-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,0.1);
+    padding:10px;
+    border-radius:8px;
+    margin-top:8px;
+}
+
+.acoes button{
+    width:28px;
+    height:28px;
+    border-radius:50%;
+    padding:0;
+}
+
+.baixo{color:#ff5252;font-weight:bold;}
+.total{font-size:18px;font-weight:bold;}
